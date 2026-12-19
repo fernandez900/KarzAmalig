@@ -1,13 +1,14 @@
 {
+  "app_id": "ca-app-pub-4973111007491283~5419655978",
   "ads_enabled": true,
   "banner_enabled": true,
-  "banner_id": "ca-app-pub-4973111007491283/7331461880",
+  "banner_id": "ca-app-pub-4973111007491283/6412409102",
   "app_open_enabled": true,
   "app_open_id": "ca-app-pub-4973111007491283/3160428370",
   "interstitial_enabled": true,
-  "interstitial_id": "ca-app-pub-4973111007491283/2706655314",
+  "interstitial_id": "ca-app-pub-4973111007491283/8082382291",
   "interstitial_interval_clicks": 2,
   "interstitial_cooldown_seconds": 45,
   "native_enabled": true,
-  "native_id": "ca-app-pub-4973111007491283/5729559420"
+  "native_id": "ca-app-pub-4973111007491283/6041898110"
 }
